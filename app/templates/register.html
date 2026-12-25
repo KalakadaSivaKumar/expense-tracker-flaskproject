@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block title %}Register · Expense Tracker{% endblock %}
+{% block content %}<section class="auth card"><h1>Create account</h1><form method="post">
+<label>Username</label><input name="username" required maxlength="80"><label>Email</label><input type="email" name="email" required>
+<label>Password</label><input type="password" name="password" minlength="6" required><button>Create account</button></form>
+<p>Already registered? <a href="{{ url_for('auth.login') }}">Login</a></p></section>{% endblock %}
